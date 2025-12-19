@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphone",
+    "brand": "Samsung",
+    "model": "Galaxy S23",
+    "price": 74999,
+    "category": "Mobile",
+    "inStock": true,
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+  },
+  {
+    "id": 2,
+    "name": "Laptop",
+    "brand": "Apple",
+    "model": "MacBook Air M2",
+    "price": 114900,
+    "category": "Computers",
+    "inStock": true,
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+  },
+  {
+    "id": 3,
+    "name": "Wireless Earbuds",
+    "brand": "Boat",
+    "model": "Airdopes 141",
+    "price": 1499,
+    "category": "Audio",
+    "inStock": false,
+    "imageUrl": "https://images.unsplash.com/photo-1606220588911-511b6b3e6c78"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "brand": "Noise",
+    "model": "ColorFit Pro 4",
+    "price": 3499,
+    "category": "Wearables",
+    "inStock": true,
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "brand": "JBL",
+    "model": "Flip 6",
+    "price": 9999,
+    "category": "Audio",
+    "inStock": true,
+    "imageUrl": "https://images.unsplash.com/photo-1585386959984-a41552231693"
+  },
+  {
+    "id": 6,
+    "name": "Tablet",
+    "brand": "Apple",
+    "model": "iPad 10th Gen",
+    "price": 44900,
+    "category": "Tablets",
+    "inStock": false,
+    "imageUrl": "https://images.unsplash.com/photo-1542751110-97427bbecf20"
+  },
+  {
+    "id": 7,
+    "name": "Smart TV",
+    "brand": "Sony",
+    "model": "Bravia X75K",
+    "price": 65999,
+    "category": "Television",
+    "inStock": true,
+    "imageUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1"
+  },
+  {
+    "id": 8,
+    "name": "Gaming Console",
+    "brand": "Sony",
+    "model": "PlayStation 5",
+    "price": 54990,
+    "category": "Gaming",
+    "inStock": true,
+    "imageUrl": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db"
+  },
+  {
+    "id": 9,
+    "name": "Power Bank",
+    "brand": "Mi",
+    "model": "10000mAh",
+    "price": 1299,
+    "category": "Accessories",
+    "inStock": true,
+    "imageUrl": "https://images.unsplash.com/photo-1612817159623-0399784fd0ce"
+  },
+  {
+    "id": 10,
+    "name": "Digital Camera",
+    "brand": "Canon",
+    "model": "EOS 1500D",
+    "price": 37999,
+    "category": "Camera",
+    "inStock": false,
+    "imageUrl": "https://images.unsplash.com/photo-1519183071298-a2962be96c3a"
+  }
+]
